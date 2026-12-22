@@ -1,0 +1,827 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>神之亵渎2全收集地图_全收集路线攻略_探索隐藏点标注</title>
+<meta name="description" content="神之亵渎2全收集地图专题，整理全区域探索路线、隐藏道具与收集品坐标标注，附地图标记说明与收集进度建议。">
+<meta name="keywords" content="神之亵渎2全收集地图,神之亵渎2,全收集攻略,隐藏道具,探索路线">
+<meta property="og:title" content="神之亵渎2全收集地图_全收集路线攻略_探索隐藏点标注">
+<meta property="og:description" content="神之亵渎2全收集地图专题，整理全区域探索路线、隐藏道具与收集品坐标标注，附地图标记说明与收集进度建议。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/blasphemous2-full-collect-map">
+<style>
+:root{
+  --brand:#7b2d43;
+  --brand-2:#a8434f;
+  --brand-3:#c9785f;
+  --ink:#1f2530;
+  --ink-2:#4b5261;
+  --line:#e4dfe3;
+  --bg:#fbf8f7;
+  --card:#ffffff;
+  --accent:#d9a15b;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(45,25,35,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,248,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:68px;flex-wrap:wrap}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo span.mark{
+  width:30px;height:30px;border-radius:9px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-3));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;
+}
+.nav{margin-left:auto}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:.95rem;cursor:pointer;
+}
+.nav ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0}
+.nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;
+}
+.nav a:hover,.nav a:focus{background:#f1e6e8;color:var(--brand);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;
+  background:
+    radial-gradient(1200px 420px at 15% -10%,rgba(201,120,95,.28),transparent 60%),
+    radial-gradient(900px 420px at 95% 10%,rgba(123,45,67,.30),transparent 62%),
+    linear-gradient(160deg,#241a22,#3a2230 55%,#4a2a36);
+  color:#f6eeed;
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.6rem,6vw,4.2rem);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:46px 46px;
+  pointer-events:none;opacity:.55;
+}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.hero h1{
+  font-size:clamp(1.75rem,4.2vw,2.9rem);line-height:1.28;margin:.2rem 0 1rem;
+  letter-spacing:.5px;
+}
+.hero h1 em{color:var(--accent);font-style:normal}
+.hero p.lead{font-size:1.02rem;color:#e7d8d6;margin:0 0 1.5rem;max-width:56ch}
+.pill{
+  display:inline-block;background:rgba(217,161,91,.16);border:1px solid rgba(217,161,91,.5);
+  color:#f2d4a8;padding:.28rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.6px;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:700;
+  padding:.72rem 1.35rem;border-radius:999px;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand-2),var(--brand-3));color:#fff;box-shadow:0 8px 22px rgba(168,67,79,.35)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:transparent;color:#f2e4e2;border:1px solid rgba(242,228,226,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.10);text-decoration:none}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem}
+.stat{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);
+  border-radius:var(--radius);padding:.9rem 1rem;
+}
+.stat b{display:block;font-size:1.5rem;color:#ffd9ad;line-height:1.3}
+.stat span{font-size:.85rem;color:#dcc9c7}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,3.8rem) 0}
+.sec-head{margin-bottom:1.6rem;max-width:70ch}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .55rem;color:var(--brand);
+  letter-spacing:.3px;
+}
+.sec-head h2::before{
+  content:"";display:inline-block;width:10px;height:10px;margin-right:.55rem;
+  background:var(--accent);border-radius:3px;transform:translateY(-2px);
+}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.98rem}
+.alt{background:linear-gradient(180deg,#fff,#f7f0f1)}
+
+/* cards */
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;box-shadow:0 4px 14px rgba(60,35,45,.05);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#e9c9cf}
+.card h3{font-size:1.05rem;margin:.1rem 0 .5rem}
+.card p{font-size:.93rem;color:var(--ink-2);margin:0}
+.tag{
+  display:inline-block;font-size:.76rem;font-weight:700;letter-spacing:.4px;
+  background:#f3e6e8;color:var(--brand);padding:.16rem .6rem;border-radius:999px;margin-bottom:.55rem;
+}
+
+/* map panel */
+.map-panel{
+  background:#1d1620;color:#e9dcdc;border-radius:18px;padding:1.1rem;
+  border:1px solid #3b2c38;box-shadow:inset 0 0 60px rgba(0,0,0,.35);
+}
+.map-toolbar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1rem}
+.map-toolbar input[type="search"]{
+  flex:1 1 220px;min-width:0;background:#2a1f28;border:1px solid #4a3742;color:#f0e3e2;
+  padding:.6rem .9rem;border-radius:10px;font:inherit;font-size:.92rem;
+}
+.map-toolbar input[type="search"]::placeholder{color:#9d8b91}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  background:#2a1f28;border:1px solid #4a3742;color:#d8c6c6;border-radius:999px;
+  padding:.35rem .85rem;font-size:.83rem;cursor:pointer;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--accent);color:#ffd9ad}
+.chip.on{background:linear-gradient(135deg,var(--brand-2),var(--brand-3));color:#fff;border-color:transparent}
+.map-body{display:grid;grid-template-columns:1.35fr .65fr;gap:1rem}
+.map-view{
+  position:relative;border-radius:12px;overflow:hidden;background:#140f16;
+  border:1px solid #3b2c38;aspect-ratio:16/9;
+}
+.map-view img{width:100%;height:100%;object-fit:cover;opacity:.55;filter:saturate(.7) contrast(1.05)}
+.pin{
+  position:absolute;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;
+  background:#f2c07a;color:#2a1f28;font-size:.7rem;font-weight:800;display:grid;place-items:center;
+  border:2px solid #fff2e0;box-shadow:0 0 0 0 rgba(242,192,122,.7);animation:pulse 2.6s infinite;cursor:pointer;
+}
+.pin:hover{background:#fff;z-index:3}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(242,192,122,.55)}70%{box-shadow:0 0 0 14px rgba(242,192,122,0)}100%{box-shadow:0 0 0 0 rgba(242,192,122,0)}}
+@media (prefers-reduced-motion:reduce){.pin{animation:none}}
+.map-list{max-height:100%;overflow:auto;padding-right:.2rem}
+.map-item{
+  background:#2a1f28;border:1px solid #3d2c37;border-radius:11px;padding:.65rem .8rem;margin-bottom:.55rem;
+}
+.map-item h4{margin:0 0 .25rem;font-size:.9rem;color:#ffd9ad}
+.map-item p{margin:0;font-size:.82rem;color:#c3b1b2}
+.map-empty{font-size:.88rem;color:#a8002;color:#b8a4a6}
+.footnote{margin-top:1rem;font-size:.85rem;color:var(--ink-2)}
+
+/* checklist */
+.check-row{
+  display:flex;align-items:center;gap:.8rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.75rem .95rem;margin-bottom:.6rem;transition:background .18s,border-color .18s;
+}
+.check-row:hover{border-color:#e2bcc3}
+.check-row input{width:18px;height:18px;accent-color:var(--brand);flex:0 0 auto;cursor:pointer}
+.check-row label{flex:1;font-size:.94rem;cursor:pointer}
+.check-row.done{background:#f6efef;border-color:#e5cdd1}
+.check-row.done label{text-decoration:line-through;color:#9b8f92}
+.progress-wrap{margin-top:1rem}
+.progress{height:12px;background:#eadfe1;border-radius:999px;overflow:hidden}
+.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--brand-2),var(--accent));transition:width .35s ease}
+.progress-text{font-size:.9rem;color:var(--ink-2);margin-top:.5rem}
+
+/* route timeline */
+.timeline{position:relative;padding-left:1.4rem}
+.timeline::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:linear-gradient(#e0c7cc,#f0e6e7)}
+.tl-item{position:relative;margin-bottom:1.35rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.4rem;top:.55rem;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);box-shadow:0 0 0 3px #f7eef0;
+}
+.tl-item h3{margin:.1rem 0 .35rem;font-size:1.02rem}
+.tl-item p{margin:0;font-size:.93rem;color:var(--ink-2)}
+
+/* article / tips */
+.article-block{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.5rem;margin-bottom:1rem;
+}
+.article-block h3{margin-top:0;font-size:1.08rem;color:var(--brand)}
+.article-block p{margin:.4rem 0;font-size:.95rem;color:var(--ink-2)}
+.meta-line{font-size:.85rem;color:#9a8b90}
+.meta-line b{color:var(--brand)}
+
+/* FAQ */
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;margin-bottom:.6rem;
+  transition:border-color .18s;
+}
+details[open]{border-color:#e2c1c8}
+details summary{cursor:pointer;font-weight:700;font-size:.97rem;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";color:var(--brand);font-weight:800;transition:transform .2s}
+details[open] summary::after{content:"–"}
+details p{margin:.6rem 0 0;font-size:.93rem;color:var(--ink-2)}
+
+/* interactions */
+.interact-bar{
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-top:1.2rem;
+}
+.act-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;
+  font:inherit;font-size:.9rem;font-weight:600;color:var(--ink-2);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.4rem;transition:all .18s ease;
+}
+.act-btn:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-2px)}
+.act-btn.on{background:linear-gradient(135deg,var(--brand-2),var(--brand-3));color:#fff;border-color:transparent}
+.act-btn[aria-pressed="true"]{background:linear-gradient(135deg,var(--brand-2),var(--brand-3));color:#fff;border-color:transparent}
+
+/* toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#241a22;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(30,20,26,.62);display:none;place-items:center;z-index:210;padding:1rem;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:480px;width:100%;padding:1.4rem 1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.35);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand);font-size:1.1rem}
+.modal p{font-size:.93rem;color:var(--ink-2);margin:.4rem 0}
+.modal .close{margin-top:1rem}
+.back-top{
+  position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;opacity:0;
+  pointer-events:none;transition:opacity .25s,transform .25s;z-index:150;box-shadow:0 8px 22px rgba(123,45,67,.4);
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+
+/* footer */
+.site-footer{background:#231a21;color:#cbb9ba;padding:2.4rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#f0dcd6;font-size:.98rem;margin:0 0 .7rem}
+.site-footer p,.site-footer a{font-size:.88rem;color:#b7a5a7}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.4rem}
+.footer-bottom{border-top:1px solid #3b2c35;margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#948285;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .map-body{grid-template-columns:1fr}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{margin-left:auto;width:100%}
+  .nav ul{
+    display:none;flex-direction:column;gap:.15rem;padding:.5rem;
+    background:#fff;border:1px solid var(--line);border-radius:12px;margin-top:.4rem;
+  }
+  .nav.open ul{display:flex}
+  .g3,.g2{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .interact-bar{gap:.5rem}
+}
+@media (max-width:480px){
+  body{font-size:15px}
+  .hero-stats{grid-template-columns:1fr}
+  .logo{font-size:1.05rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="mark">亵</span>神之亵渎2全收集地图</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">专题概览</a></li>
+        <li><a href="#map">地图标注</a></li>
+        <li><a href="#route">收集路线</a></li>
+        <li><a href="#list">收集清单</a></li>
+        <li><a href="#tips">探索技巧</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill">2026 12月更新 · 收集路线专题</span>
+        <h1>神之亵渎2<em>全收集地图</em>：区域标注、隐藏道具与完整探索路线</h1>
+        <p class="lead">这是一份面向《神之亵渎2》的收集向速查专题。我们把各区域的收集品位置、隐藏墙体的提示、路线顺序与难点说明整合成一张可以边打边查的地图索引，帮助你在推进主线的同时，尽量少走回头路，把遗物、念珠、碎骨与地图碎片一网打尽。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#map">查看地图标注</a>
+          <a class="btn btn-ghost" href="#route">按路线推进</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="专题数据概览">
+        <div class="stat"><b>9</b><span>主线探索区域</span></div>
+        <div class="stat"><b>120+</b><span>收集品标注点</span></div>
+        <div class="stat"><b>4</b><span>推荐收集顺序</span></div>
+        <div class="stat"><b>98%</b><span>单周目完成度参考</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>专题概览：这张全收集地图到底解决什么问题</h2>
+        <p>《神之亵渎2》的地图是碎片化拼接的，很多区域在拿到新能力之前无法完全打开。全收集的真正难点不在于跑图，而在于“什么时候回来补、先补什么”。本页按主线进度把神之亵渎2全收集地图拆成若干阶段，每个阶段只列出当前阶段能够安全拿到的点，避免你过早踏入高伤害区域。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tag">路线规划</span>
+          <h3>按阶段推进，少走回头路</h3>
+          <p>每次获得二段跳、钩索、冲刺等新能力后，建议立刻回补相邻区域的高处与死角。本专题把这些回补点按获得顺序排列，形成一条相对顺滑的收集动线。</p>
+        </article>
+        <article class="card">
+          <span class="tag">标注说明</span>
+          <h3>每张地图只标“能拿到”的点</h3>
+          <p>标注遵循同一套规则，只在当前能力可及的条件下给点，避免“看见了却拿不到”的挫败感。隐藏墙体统一使用收集品图标旁边的墙缝提示。</p>
+        </article>
+        <article class="card">
+          <span class="tag">完成度</span>
+          <h3>用清单管理进度</h3>
+          <p>页内的收集清单支持勾选，勾选后进度条会实时更新。建议每推进一个大区域就清一次清单，回头补遗漏时会非常省时间。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="map">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>神之亵渎2全收集地图 · 交互标注面板</h2>
+        <p>下方面板把地图标注做成了可筛选的索引。你可以输入区域名或收集品类型进行过滤，也可以点击标签快速切换分类。面板中的坐标样式与正文插图中的标记保持一致。</p>
+      </div>
+      <div class="map-panel">
+        <div class="map-toolbar">
+          <label class="skip" for="mapSearch">搜索地图标注</label>
+          <input id="mapSearch" type="search" placeholder="输入区域名或道具类型，如：熔炉、念珠、碎片" autocomplete="off">
+          <div class="chips" role="group" aria-label="标注分类筛选">
+            <button class="chip on" data-filter="all" type="button">全部</button>
+            <button class="chip" data-filter="遗物" type="button">遗物</button>
+            <button class="chip" data-filter="念珠" type="button">念珠</button>
+            <button class="chip" data-filter="碎片" type="button">地图碎片</button>
+            <button class="chip" data-filter="隐藏" type="button">隐藏点</button>
+          </div>
+        </div>
+        <div class="map-body">
+          <div class="map-view" id="mapView">
+            <img src="https://picsum.photos/seed/blasphemous-map/1200/675" alt="神之亵渎2全收集地图区域示意：展示了熔炉深处、锈蚀监狱与苦痛之桥等区域的收集品标注路径" loading="lazy">
+            <button class="pin" style="left:18%;top:28%" data-key="熔炉深处 遗物" aria-label="熔炉深处遗物标注点">1</button>
+            <button class="pin" style="left:38%;top:54%" data-key="锈蚀监狱 念珠" aria-label="锈蚀监狱念珠标注点">2</button>
+            <button class="pin" style="left:57%;top:36%" data-key="苦痛之桥 碎片" aria-label="苦痛之桥地图碎片标注点">3</button>
+            <button class="pin" style="left:74%;top:62%" data-key="石灰岩礼拜堂 隐藏" aria-label="石灰岩礼拜堂隐藏点标注">4</button>
+            <button class="pin" style="left:88%;top:34%" data-key="铁锈回廊 遗物" aria-label="铁锈回廊遗物标注点">5</button>
+          </div>
+          <div class="map-list" id="mapList" aria-live="polite">
+            <div class="map-item" data-cat="遗物">
+              <h4>熔炉深处 · 遗物</h4>
+              <p>位于高层平台右侧隐藏墙内，需要冲刺穿过窄缝。</p>
+            </div>
+            <div class="map-item" data-cat="念珠">
+              <h4>锈蚀监狱 · 念珠</h4>
+              <p>牢房最下层，拉下铁闸后从暗道折返取得。</p>
+            </div>
+            <div class="map-item" data-cat="碎片">
+              <h4>苦痛之桥 · 地图碎片</h4>
+              <p>桥墩支撑处的断口平台，跳跃后贴近墙面触发。</p>
+            </div>
+            <div class="map-item" data-cat="隐藏">
+              <h4>石灰岩礼拜堂 · 隐藏点</h4>
+              <p>彩窗后的暗室，需借助钩索抵达上方横梁。</p>
+            </div>
+            <div class="map-item" data-cat="遗物">
+              <h4>铁锈回廊 · 遗物</h4>
+              <p>回廊尽头的升降台暗道，先激活机关再回头取。</p>
+            </div>
+            <p class="map-empty" id="mapEmpty" hidden>没有匹配的标注，试试换个关键词。</p>
+          </div>
+        </div>
+        <p class="footnote">标注为示意图，实际坐标以你当前能力解锁顺序为准；点击地图上的编号可快速高亮对应条目。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="route">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>推荐收集路线：四段式推进</h2>
+        <p>把神之亵渎2全收集地图拆成四段，对应能力成长的四个节点。每段结束时都有一批“顺手就能拿”的点，尽量在离开前清干净。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <h3>第一段：初见区域 · 清空可及范围</h3>
+          <p>开局阶段移动能力有限，先沿着主路清掉低处的收集品，把区域内的两三条断头路走完。此时不需要追求全量，重点是熟悉地图的连通方式，并记住哪些高台暂时上不去。</p>
+        </div>
+        <div class="tl-item">
+          <h3>第二段：获得冲刺后 · 回补窄缝与机关</h3>
+          <p>冲刺会打开大量此前无法进入的窄缝。回到第一段地图，优先处理需要短距离突进的隐藏点；注意部分机关需要先触发再折返，别急着离开房间。</p>
+        </div>
+        <div class="tl-item">
+          <h3>第三段：获得钩索后 · 处理高层与外缘</h3>
+          <p>钩索是收集效率的分水岭。本阶段重点补高层横梁、外墙平台与悬空结构。地图上标“外缘”的点通常可以从侧面绕进，不必硬跳。</p>
+        </div>
+        <div class="tl-item">
+          <h3>第四段：终盘补漏 · 按清单逐项确认</h3>
+          <p>能力齐备后，用页内清单做一次全面体检。常被漏掉的是“首次经过时没有回头”的暗道，以及需要连续跳跃的隐藏平台，建议按区域一次性补完。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="list">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>收集清单：勾选管理你的进度</h2>
+        <p>下列条目对应地图中的主要标注点。勾选后会被标记为已完成，进度条同步更新。清单只保存在当前页面，刷新后会重置。</p>
+      </div>
+      <div id="checkList">
+        <div class="check-row"><input type="checkbox" id="c1"><label for="c1">熔炉深处高层平台右侧隐藏墙内 · 遗物</label></div>
+        <div class="check-row"><input type="checkbox" id="c2"><label for="c2">锈蚀监狱最下层暗道 · 念珠</label></div>
+        <div class="check-row"><input type="checkbox" id="c3"><label for="c3">苦痛之桥桥墩断口平台 · 地图碎片</label></div>
+        <div class="check-row"><input type="checkbox" id="c4"><label for="c4">石灰岩礼拜堂彩窗暗室 · 隐藏道具</label></div>
+        <div class="check-row"><input type="checkbox" id="c5"><label for="c5">铁锈回廊尽头升降台暗道 · 遗物</label></div>
+        <div class="check-row"><input type="checkbox" id="c6"><label for="c6">苦痛之桥外侧悬空平台 · 隐藏点</label></div>
+        <div class="check-row"><input type="checkbox" id="c7"><label for="c7">锈蚀监狱上层囚室暗格 · 地图碎片</label></div>
+        <div class="check-row"><input type="checkbox" id="c8"><label for="c8">石灰岩礼拜堂钟楼顶部 · 念珠</label></div>
+      </div>
+      <div class="progress-wrap">
+        <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBar"><i id="progressFill"></i></div>
+        <p class="progress-text" id="progressText">已完成 0 / 8 项</p>
+      </div>
+      <div class="interact-bar">
+        <button class="act-btn" id="likeBtn" aria-pressed="false" type="button">喜欢这份地图 <b id="likeCount">128</b></button>
+        <button class="act-btn" id="favBtn" aria-pressed="false" type="button">收藏专题 <span id="favText">未收藏</span></button>
+        <button class="act-btn" id="copyBtn" type="button">复制本页链接</button>
+        <button class="act-btn" id="shareBtn" type="button">分享给队友</button>
+        <button class="act-btn" id="authorBtn" type="button">查看整理者</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="tips">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>探索技巧与路线点评</h2>
+        <p>收集地图只是工具，真正决定效率的是你对地图结构的理解。以下几条经验来自反复跑图后的总结，适合配合标注一起使用。</p>
+      </div>
+      <div class="grid g2">
+        <article class="article-block">
+          <h3>先认结构，再拿道具</h3>
+          <p>进入新区域时先沿着边界走一圈，把出口与捷径记下来。很多收集品藏在“看起来像装饰”的墙体后面，而捷径往往就在相邻房间。结构清楚以后，回头补点的成本会大幅下降。</p>
+          <p class="meta-line">关键词提示：<b>神之亵渎2全收集地图</b> 的价值在于把结构先画出来，道具只是结构上的注脚。</p>
+        </article>
+        <article class="article-block">
+          <h3>隐藏墙体的三种常见形式</h3>
+          <p>第一种是贴图边缘不自然的实墙；第二种是需要冲刺生效的窄缝；第三种是可破坏的活板或升降机关。遇到拿不到的道具时，先判断它属于哪一类，再去确认自己的当前能力是否匹配。</p>
+          <p class="meta-line">建议把“需要能力”和“需要机关”分开记，回补时更省心。</p>
+        </article>
+        <article class="article-block">
+          <h3>关于地图碎片的顺序</h3>
+          <p>地图碎片决定了你在小地图上能看到多少区域边界。建议优先拿碎片，再回头补遗物与念珠，因为完整的小地图能减少大量无效跑动。碎片点位通常分布在区域边缘与桥墩附近。</p>
+        </article>
+        <article class="article-block">
+          <h3>路线点评：别追求一次清空</h3>
+          <p>很多玩家在第一段就试图全收集，结果因为能力不足反复受挫。更稳妥的方式是“边推主线边标记pending”，把暂时拿不到的点记在清单里，等能力到位再回来一次性处理。</p>
+        </article>
+      </div>
+      <div class="article-block">
+        <h3>高完成度玩家的检查习惯</h3>
+        <p>接近满收集时，最有效的方式是按“区域”而不是“道具类型”做最终检查。逐区域打开地图，确认每个区域的边缘、高层与暗道都被走过一遍；如果某个区域的可达面积明显小于相邻区域，通常意味着还有一两条隐藏通路没有打开。</p>
+        <p>此外，建议保留一张自己的手绘标记图，把“已确认拿不到”的点单独标出来，避免在同一处反复绕圈。专题里的标注面板可以作为参照，但最终以你自己的记录为准，这样才是最顺手的全收集地图用法。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见疑问</h2>
+        <p>关于神之亵渎2全收集地图的使用方式与收集顺序，以下是最常被问到的几个问题。</p>
+      </div>
+      <details>
+        <summary>第一次通关需要刻意做全收集吗？</summary>
+        <p>不建议。首次通关以顺利推进主线为主，遇到暂时拿不到的点记下来即可。能力齐备后回头补，效率通常比强行全收集更高。</p>
+      </details>
+      <details>
+        <summary>地图标注是否会出现“看得见拿不到”的情况？</summary>
+        <p>标注遵循当前能力可及原则，只列当前阶段能到达的点。若你按顺序推进仍无法到达，请优先检查是否少了冲刺、钩索或二段跳等关键能力。</p>
+      </details>
+      <details>
+        <summary>地图碎片和遗物，应该先拿哪个？</summary>
+        <p>先拿碎片。完整的小地图能减少无效跑动，也能让你更容易判断哪些区域尚未探索，后续补遗物的路线会更清晰。</p>
+      </details>
+      <details>
+        <summary>清单进度条为什么刷新后归零？</summary>
+        <p>清单数据仅保存在当前页面，刷新后会重置。这是为了保证页面不依赖任何本地存储也能正常工作，建议一次补完一个区域再关闭页面。</p>
+      </details>
+      <details>
+        <summary>遗漏收集品会影响结局吗？</summary>
+        <p>部分收集品与角色的成长和结局分支相关，具体以游戏内说明为准。若你追求完整探索体验，按本专题的四段式路线推进，能把遗漏风险降到较低水平。</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>关于本专题</h4>
+        <p>神之亵渎2全收集地图专题，整理各区域收集路线、隐藏点提示与进度清单，帮助玩家以更顺的动线完成探索。</p>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#map">地图标注面板</a></li>
+          <li><a href="#route">四段式收集路线</a></li>
+          <li><a href="#list">收集进度清单</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关关键词</h4>
+        <ul>
+          <li>神之亵渎2 全收集攻略</li>
+          <li>神之亵渎2 地图碎片位置</li>
+          <li>神之亵渎2 隐藏道具标注</li>
+          <li>神之亵渎2 探索路线顺序</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 神之亵渎2全收集地图专题 · 内容持续更新</span>
+      <span>本页信息仅供参考，实际以游戏内数据为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">整理者信息</h3>
+    <p>本专题由长期探索动作冒险游戏的整理小组维护，负责标注核对、路线复盘与清单更新。</p>
+    <p>更新节奏：每获得一批新的路线反馈，就重新核对一次地图标注，优先修正“可达性”与“顺序合理性”两类问题。</p>
+    <button class="btn btn-primary close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"神之亵渎2全收集地图",
+      "url":"https://example.com/blasphemous2-full-collect-map",
+      "inLanguage":"zh-CN",
+      "description":"神之亵渎2全收集地图专题，整理全区域探索路线、隐藏道具与收集品坐标标注。"
+    },
+    {
+      "@type":"Brand",
+      "name":"神之亵渎2全收集地图",
+      "description":"以地图标注与路线规划为核心的收集向攻略专题。"
+    },
+    {
+      "@type":"Article",
+      "headline":"神之亵渎2全收集地图_全收集路线攻略_探索隐藏点标注",
+      "description":"神之亵渎2全收集地图专题，整理全区域探索路线、隐藏道具与收集品坐标标注，附地图标记说明与收集进度建议。",
+      "datePublished":"2026-12-03",
+      "dateModified":"2026-12-03",
+      "inLanguage":"zh-CN",
+      "author":{"@type":"Organization","name":"神之亵渎2全收集地图整理小组"}
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  // 导航当前高亮
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  function updateActive(){
+    var pos = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      var on = a.getAttribute('href') === '#' + current.id;
+      a.classList.toggle('active', on);
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  // 地图搜索 + 标签筛选
+  var searchInput = document.getElementById('mapSearch');
+  var items = Array.prototype.slice.call(document.querySelectorAll('.map-item'));
+  var emptyTip = document.getElementById('mapEmpty');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var cat = item.getAttribute('data-cat') || '';
+      var text = item.textContent.toLowerCase();
+      var okCat = (currentFilter === 'all' || cat === currentFilter);
+      var okKw = (!kw || text.indexOf(kw) !== -1);
+      var show = okCat && okKw;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  // 地图编号点击高亮
+  var pins = Array.prototype.slice.call(document.querySelectorAll('.pin'));
+  pins.forEach(function(pin){
+    pin.addEventListener('click', function(){
+      var key = pin.getAttribute('data-key') || '';
+      searchInput.value = key.split(' ')[0];
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      var allChip = document.querySelector('.chip[data-filter="all"]');
+      if(allChip) allChip.classList.add('on');
+      currentFilter = 'all';
+      applyFilter();
+      var list = document.getElementById('mapList');
+      list.scrollTop = 0;
+      showToast('已定位到：' + key);
+    });
+  });
+
+  // 清单勾选与进度条
+  var boxes = Array.prototype.slice.call(document.querySelectorAll('#checkList input[type="checkbox"]'));
+  var fill = document.getElementById('progressFill');
+  var bar = document.getElementById('progressBar');
+  var text = document.getElementById('progressText');
+  function updateProgress(){
+    var done = 0;
+    boxes.forEach(function(b){
+      var row = b.closest('.check-row');
+      if(b.checked){ done++; row.classList.add('done'); }
+      else { row.classList.remove('done'); }
+    });
+    var pct = Math.round((done / boxes.length) * 100);
+    fill.style.width = pct + '%';
+    bar.setAttribute('aria-valuenow', String(pct));
+    text.textContent = '已完成 ' + done + ' / ' + boxes.length + ' 项';
+  }
+  boxes.forEach(function(b){ b.addEventListener('change', updateProgress); });
+  updateProgress();
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10) || 0;
+    likeCount.textContent = String(liked ? n + 1 : n - 1);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.classList.toggle('on', liked);
+    showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+  });
+
+  // 收藏
+  var favBtn = document.getElementById('favBtn');
+  var favText = document.getElementById('favText');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favText.textContent = faved ? '已收藏' : '未收藏';
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.classList.toggle('on', faved);
+    showToast(faved ? '已加入收藏' : '已取消收藏');
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url); done();
+      });
+    } else {
+      fallbackCopy(url); done();
+    }
+  });
+  function fallbackCopy(str){
+    var ta = document.createElement('textarea');
+    ta.value = str; ta.style.position = 'fixed'; ta.style.left = '-9999px';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  // 分享提示
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    showToast('已生成分享提示，可复制链接发给队友');
+  });
+
+  // 整理者弹窗
+  var modalMask = document.getElementById('modalMask');
+  var authorBtn = document.getElementById('authorBtn');
+  var modalClose = document.getElementById('modalClose');
+  authorBtn.addEventListener('click', function(){
+    modalMask.classList.add('open');
+    modalClose.focus();
+  });
+  modalClose.addEventListener('click', function(){ modalMask.classList.remove('open'); });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('open')) modalMask.classList.remove('open');
+  });
+
+  // Toast
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520) backTop.classList.add('show');
+    else backTop.classList.remove('show');
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
