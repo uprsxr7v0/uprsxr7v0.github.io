@@ -1,0 +1,922 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全网舆论热点实时监测_舆情预警与舆论分析_热点追踪平台</title>
+<meta name="description" content="全网舆论热点实时监测平台，7×24小时聚合新闻、社交、短视频舆情，智能预警、情感分析与传播溯源，助品牌与政务及时掌握舆论走向。">
+<meta name="keywords" content="全网舆论热点实时监测,舆情监测,热点追踪,舆情预警,舆论分析,舆情洞察">
+<meta name="author" content="舆观科技">
+<meta property="og:title" content="全网舆论热点实时监测_舆情预警与舆论分析_热点追踪平台">
+<meta property="og:description" content="7×24小时全网舆论热点实时监测，智能舆情预警、情感分析与传播溯源，让每一次舆论波动都被及时看见。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.yuguan-tech.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "舆观科技",
+  "url": "https://www.yuguan-tech.example/",
+  "description": "全网舆论热点实时监测服务商，提供舆情预警、舆论分析、热点追踪与传播溯源能力。",
+  "foundingDate": "2016",
+  "areaServed": "CN",
+  "sameAs": ["https://www.yuguan-tech.example/about"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-400-800-1930",
+    "contactType": "customer service",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "全网舆论热点实时监测",
+  "url": "https://www.yuguan-tech.example/",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.yuguan-tech.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f5fd6;
+  --brand-2:#3f8ae0;
+  --brand-deep:#123a86;
+  --accent:#f2704a;
+  --ink:#101828;
+  --ink-2:#33405a;
+  --muted:#667085;
+  --line:#dfe5f0;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --ok:#12986b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,58,134,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{padding-left:1.15rem;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);}
+h3{font-size:clamp(1.08rem,1.7vw,1.28rem);}
+p{margin:0 0 1em;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1.2rem;
+  min-height:68px;
+}
+.logo{
+  font-weight:800;font-size:1.05rem;letter-spacing:.5px;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2) 70%,#7cc0ff);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+}
+.nav{margin-left:auto;}
+.nav-list{list-style:none;display:flex;gap:.25rem;margin:0;padding:0;}
+.nav-list a{
+  display:block;padding:.5rem .8rem;border-radius:10px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:#e9f0fd;color:var(--brand-deep);}
+.nav-list a.active{background:var(--brand);color:#fff;}
+.nav-cta{
+  background:var(--accent);color:#fff;padding:.55rem 1.05rem;border-radius:10px;
+  font-size:.92rem;font-weight:600;white-space:nowrap;transition:filter .2s;
+  border:0;cursor:pointer;
+}
+.nav-cta:hover{filter:brightness(1.06);}
+.menu-btn{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:42px;cursor:pointer;align-items:center;justify-content:center;
+  flex-direction:column;gap:4px;padding:0;
+}
+.menu-btn span{display:block;width:20px;height:2px;background:var(--ink-2);border-radius:2px;}
+
+@media (max-width:900px){
+  .menu-btn{display:flex;margin-left:auto;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    display:none;margin:0;padding:.6rem .9rem 1rem;
+  }
+  .nav.open{display:block;}
+  .nav-list{flex-direction:column;gap:.1rem;}
+  .nav-list a{padding:.75rem .6rem;font-size:1rem;}
+  .nav-cta{width:100%;margin-top:.6rem;padding:.75rem;font-size:1rem;}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 12% -10%,rgba(63,138,224,.22),transparent 60%),
+    radial-gradient(820px 400px at 92% 8%,rgba(242,112,74,.16),transparent 62%),
+    linear-gradient(180deg,#eef4ff,#f5f8fd 70%);
+  padding:clamp(2.2rem,5vw,4.4rem) 0 clamp(2rem,4vw,3.2rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+.eyebrow{
+  display:inline-block;background:#e2ecff;color:var(--brand-deep);
+  border-radius:999px;padding:.3rem .9rem;font-size:.83rem;font-weight:600;margin-bottom:1rem;
+  border:1px solid #cfe0ff;
+}
+.hero h1{font-size:clamp(1.75rem,3.6vw,2.7rem);letter-spacing:.3px;}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero-lead{color:var(--ink-2);font-size:clamp(1rem,1.35vw,1.1rem);max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;padding:.8rem 1.4rem;
+  font-size:.98rem;font-weight:600;cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,95,214,.28);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(31,95,214,.34);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:#c8d8f8;}
+.btn-ghost:hover{background:#eef4ff;transform:translateY(-2px);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.8rem;
+  border-top:1px dashed var(--line);padding-top:1.3rem;
+}
+.stat b{display:block;font-size:clamp(1.2rem,2vw,1.6rem);color:var(--brand-deep);}
+.stat span{font-size:.85rem;color:var(--muted);}
+.hero-visual{
+  background:#fff;border-radius:20px;box-shadow:var(--shadow);border:1px solid var(--line);
+  padding:1.1rem;position:relative;
+}
+.hero-visual figure{margin:0;border-radius:14px;overflow:hidden;}
+.hero-visual figcaption{font-size:.82rem;color:var(--muted);padding:.6rem .3rem 0;}
+.pulse-bar{display:flex;gap:.4rem;align-items:flex-end;height:74px;margin-top:.9rem;}
+.pulse-bar i{
+  flex:1;background:linear-gradient(180deg,var(--brand-2),#c7dcff);border-radius:5px 5px 2px 2px;
+  animation:pulse 2.4s ease-in-out infinite;
+}
+.pulse-bar i:nth-child(2){animation-delay:.15s;}
+.pulse-bar i:nth-child(3){animation-delay:.3s;}
+.pulse-bar i:nth-child(4){animation-delay:.45s;}
+.pulse-bar i:nth-child(5){animation-delay:.6s;}
+.pulse-bar i:nth-child(6){animation-delay:.75s;}
+.pulse-bar i:nth-child(7){animation-delay:.9s;}
+.pulse-bar i:nth-child(8){animation-delay:1.05s;}
+@keyframes pulse{0%,100%{opacity:.55;transform:scaleY(.75);}50%{opacity:1;transform:scaleY(1);}}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:repeat(3,minmax(0,1fr));}
+}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{max-width:52em;margin-bottom:1.8rem;}
+.section-head h2{margin-bottom:.4rem;}
+.section-head p{color:var(--muted);}
+.section-head .tag{color:var(--accent);font-weight:700;font-size:.86rem;letter-spacing:1px;text-transform:uppercase;}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* Feature cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6rem;align-items:center;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .2s,box-shadow .25s,border-color .2s;
+  display:flex;flex-direction:column;gap:.35rem;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd2fa;}
+.card .ico{
+  width:42px;height:42px;border-radius:12px;background:#eaf1fe;color:var(--brand);
+  display:grid;place-items:center;font-size:1.15rem;font-weight:700;margin-bottom:.4rem;
+}
+.card h3{margin:0 0 .2rem;}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0;}
+@media (max-width:980px){.grid-3{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media (max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr;}}
+
+/* Hotspot list / filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.3rem;}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.45rem .7rem;min-width:min(320px,100%);flex:1 1 260px;
+}
+.search-box input{
+  border:0;outline:0;background:transparent;font:inherit;font-size:.95rem;color:var(--ink);
+  flex:1;padding:.25rem 0;min-width:0;
+}
+.search-box input::placeholder{color:#9aa6ba;}
+.search-box .s-ico{color:var(--brand);font-size:.95rem;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem .95rem;font-size:.87rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:#b7cdf6;color:var(--brand-deep);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.hot-list{display:grid;gap:1rem;grid-template-columns:repeat(2,minmax(0,1fr));}
+@media (max-width:820px){.hot-list{grid-template-columns:1fr;}}
+.hot-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;
+  transition:transform .2s,box-shadow .25s;
+}
+.hot-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.hot-card[hidden]{display:none;}
+.hot-top{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;}
+.heat{
+  font-size:.78rem;font-weight:700;color:#b4421f;background:#ffeee8;border-radius:8px;
+  padding:.15rem .55rem;border:1px solid #ffd9cd;
+}
+.cat{font-size:.78rem;color:var(--brand-deep);background:#e9f0fd;border-radius:8px;padding:.15rem .55rem;}
+.hot-card h3{font-size:1.05rem;margin:0;}
+.hot-card p{font-size:.93rem;color:var(--ink-2);margin:0;}
+.meta-row{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;margin-top:.3rem;
+  border-top:1px dashed var(--line);padding-top:.7rem;}
+.meta-row .src{font-size:.82rem;color:var(--muted);margin-right:auto;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.3rem .7rem;
+  font-size:.82rem;cursor:pointer;font-family:inherit;color:var(--ink-2);transition:.2s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:#b7cdf6;color:var(--brand-deep);background:#f4f8ff;}
+.mini-btn.on{background:#e7f6ef;border-color:#a9dfc6;color:var(--ok);font-weight:600;}
+.empty-note{color:var(--muted);font-size:.92rem;padding:1rem 0;}
+
+/* Process */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.1rem;counter-reset:s;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  position:relative;
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:var(--brand-deep);color:#fff;font-weight:700;font-size:.94rem;margin-bottom:.6rem;
+}
+.step h3{font-size:1.02rem;}
+.step p{font-size:.92rem;color:var(--ink-2);margin:0;}
+@media (max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media (max-width:520px){.steps{grid-template-columns:1fr;}}
+
+/* Cases */
+.case-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem;}
+.case{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .25s;
+}
+.case:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.case figure{margin:0;}
+.case .body{padding:1.1rem 1.2rem 1.3rem;}
+.case h3{font-size:1.02rem;margin-bottom:.35rem;}
+.case p{font-size:.92rem;color:var(--ink-2);margin:0;}
+.case .kpi{display:flex;gap:1rem;margin-top:.7rem;font-size:.84rem;color:var(--brand-deep);font-weight:600;flex-wrap:wrap;}
+@media (max-width:900px){.case-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:620px){.case-grid{grid-template-columns:1fr;}}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;max-width:60em;}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem .2rem;
+  transition:box-shadow .2s,border-color .2s;
+}
+details.faq[open]{box-shadow:var(--shadow);border-color:#bcd2fa;}
+details.faq summary{
+  cursor:pointer;list-style:none;padding:.95rem 1.1rem;font-weight:600;font-size:1rem;
+  display:flex;gap:.8rem;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none;}
+details.faq summary::before{
+  content:"+";color:var(--brand);font-weight:700;font-size:1.15rem;flex:0 0 auto;
+  width:1.1rem;text-align:center;
+}
+details.faq[open] summary::before{content:"–";}
+details.faq .faq-body{padding:0 1.1rem 1.05rem 2.9rem;color:var(--ink-2);font-size:.94rem;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 58%,#3f8ae0);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center;
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:#dce8ff;margin:0;}
+.cta-band .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:0 8px 20px rgba(0,0,0,.16);}
+.cta-band .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.1rem;}
+@media (max-width:800px){.cta-band{grid-template-columns:1fr;}}
+
+/* Footer */
+.site-footer{background:#0e1c38;color:#c3d0e6;padding:3rem 0 2rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem;}
+.footer-grid h4{color:#fff;font-size:.98rem;margin-bottom:.8rem;}
+.footer-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem;}
+.footer-grid a:hover{color:#fff;text-decoration:underline;}
+.footer-note{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.84rem;color:#93a5c1;display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr;}}
+
+/* Floating controls */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:14px;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;display:none;
+  align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(31,95,214,.35);z-index:60;
+}
+.to-top.show{display:flex;}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#101828;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:99;box-shadow:0 12px 28px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,24,40,.55);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:100;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;padding:1.6rem;max-width:460px;width:100%;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  max-height:88vh;overflow:auto;
+}
+.modal h3{margin-bottom:.5rem;}
+.modal p{font-size:.93rem;color:var(--ink-2);}
+.modal .row{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1rem;}
+.modal input,.modal textarea{
+  width:100%;font:inherit;border:1px solid var(--line);border-radius:10px;padding:.6rem .75rem;
+  margin-bottom:.7rem;font-size:.94rem;color:var(--ink);background:#fbfdff;
+}
+.modal label{font-size:.86rem;color:var(--muted);}
+.link-copy{
+  word-break:break-all;background:#f2f6fd;border:1px dashed #c8d8f8;border-radius:10px;
+  padding:.6rem .75rem;font-size:.86rem;color:var(--brand-deep);
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="全网舆论热点实时监测首页">
+      <span class="logo-mark" aria-hidden="true">舆</span>
+      <span>全网舆论热点实时监测</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#overview">能力概览</a></li>
+        <li><a href="#hotspots">热点榜单</a></li>
+        <li><a href="#process">监测流程</a></li>
+        <li><a href="#cases">行业实践</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+      <button class="nav-cta" id="trialBtn" type="button">申请监测体验</button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">7×24 小时舆情值守 · 分钟级预警</span>
+        <h1 id="heroTitle">全网舆论热点<em>实时监测</em>，让每一次舆论波动都被提前看见</h1>
+        <p class="hero-lead">覆盖新闻门户、社交平台、短视频、论坛与评论区，全网舆论热点实时监测系统以秒级抓取、智能聚类与情感识别，帮助品牌、政务与机构在热点发酵初期完成研判、响应与复盘。</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" type="button" data-toast="已提交体验申请，顾问将在1个工作日内与您联系">预约系统演示</button>
+          <a class="btn btn-ghost" href="#hotspots">查看今日热点榜单</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1200万+</b><span>日均采集信息量</span></div>
+          <div class="stat"><b>&lt;60秒</b><span>热点预警触达</span></div>
+          <div class="stat"><b>98.6%</b><span>情感识别准确率</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=70" alt="全网舆论热点实时监测大屏，展示舆情热度曲线与热点分布" width="900" height="560" loading="eager">
+          <figcaption>实时热度看板：按平台、地域、话题维度同步刷新舆论走势</figcaption>
+        </figure>
+        <div class="pulse-bar" aria-hidden="true">
+          <i style="height:45%"></i><i style="height:70%"></i><i style="height:38%"></i><i style="height:88%"></i>
+          <i style="height:62%"></i><i style="height:94%"></i><i style="height:52%"></i><i style="height:76%"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Overview</span>
+        <h2 id="overviewTitle">为什么全网舆论热点实时监测正在成为品牌必备能力</h2>
+        <p>舆论热点的生命周期已经从“天”缩短到“小时”。一条评论区截图、一段剪辑视频，都可能成为下一次舆论事件的起点。实时监测不是简单的关键词抓取，而是把分散在全网的公开信息汇聚为可判断、可预警、可追溯的舆情线索。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>全域覆盖，不遗漏角落</h3>
+          <p>接入新闻客户端、微博、微信、短视频、问答社区、电商评价与地方论坛等多类型信源，维持对热点话题的持续追踪，避免因单一渠道盲区造成的判断偏差。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>分钟级热点预警</h3>
+          <p>当负面声量增速、转发峰值或情感指数越过阈值，系统自动推送预警通知，同步给出核心观点摘要与代表性原文链接，减少人工翻找的时间成本。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◍</div>
+          <h3>情感与立场分析</h3>
+          <p>对文本进行情感极性、诉求归类与立场倾向识别，区分理性讨论与情绪宣泄，为回应口径设计提供更贴近语境的参考依据。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">⌗</div>
+          <h3>传播路径与溯源</h3>
+          <p>梳理热点扩散的节点与节奏，识别关键转发账号与内容聚合页面，还原舆论从萌芽、扩散到回落的全过程时间线。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◇</div>
+          <h3>专题定制看板</h3>
+          <p>为品牌活动、产品发布与重大节点建立专属监测专题，设置独立词库与指标口径，实时呈现声量、情感与话题结构的动态变化。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✎</div>
+          <h3>研判报告自动生成</h3>
+          <p>按日、周、月自动汇总舆情走势与典型事件，输出结构化研判报告，支持导出与团队协作批注，便于对外汇报与内部复盘留存。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="hotspots" class="alt" aria-labelledby="hotTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Live Hotspots</span>
+        <h2 id="hotTitle">今日舆论热点榜单与实时监测线索</h2>
+        <p>以下为监测中心在 2026 年 12 月 3 日捕捉到的代表性舆论热点线索，按类别展示热度、核心争议与监测要点，可输入关键词自行筛选。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span class="s-ico" aria-hidden="true">⌕</span>
+          <label for="hotSearch" class="sr-only" style="position:absolute;left:-9999px;">筛选热点</label>
+          <input id="hotSearch" type="search" placeholder="输入话题关键词，例如：服务、食品安全、天气" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="按类别筛选热点">
+          <button class="chip" type="button" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-cat="消费" aria-pressed="false">消费</button>
+          <button class="chip" type="button" data-cat="民生" aria-pressed="false">民生</button>
+          <button class="chip" type="button" data-cat="文娱" aria-pressed="false">文娱</button>
+          <button class="chip" type="button" data-cat="科技" aria-pressed="false">科技</button>
+        </div>
+      </div>
+
+      <div class="hot-list" id="hotList">
+        <article class="hot-card" data-cat="消费" data-text="连锁餐饮 预制菜标识 消费者知情权 门店公告">
+          <div class="hot-top">
+            <span class="heat">热度 96</span><span class="cat">消费</span>
+          </div>
+          <h3>连锁餐饮预制菜标识话题持续升温</h3>
+          <p>多地消费者围绕门店是否明示预制菜展开讨论，舆论关注点集中在知情权、价格透明度与口味预期落差，部分门店公告被逐条截屏比对。</p>
+          <div class="meta-row">
+            <span class="src">信源：本地生活点评 · 短视频评论</span>
+            <button class="mini-btn like" type="button" aria-pressed="false">点赞 <b>1284</b></button>
+            <button class="mini-btn fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="hot-card" data-cat="民生" data-text="强雨雪天气 交通出行 预警 高速封闭">
+          <div class="hot-top">
+            <span class="heat">热度 92</span><span class="cat">民生</span>
+          </div>
+          <h3>冬季强雨雪预警引发出行安排集中讨论</h3>
+          <p>气象预警发布后，航班延误、高速通行与学校作息成为高频追问，沿线城市服务账号的回应速度成为舆论评价的重要参考。</p>
+          <div class="meta-row">
+            <span class="src">信源：新闻快讯 · 政务留言板</span>
+            <button class="mini-btn like" type="button" aria-pressed="false">点赞 <b>964</b></button>
+            <button class="mini-btn fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="hot-card" data-cat="文娱" data-text="剧集收官 口碑 收视 演员 讨论">
+          <div class="hot-top">
+            <span class="heat">热度 89</span><span class="cat">文娱</span>
+          </div>
+          <h3>年末剧集收官，口碑两极讨论进入高位</h3>
+          <p>剧情走向与角色塑造成为主要争议点，弹幕与短评平台出现明显的观点分层，制作方回应节奏直接影响话题在热搜榜的停留时长。</p>
+          <div class="meta-row">
+            <span class="src">信源：短评平台 · 影视社区</span>
+            <button class="mini-btn like" type="button" aria-pressed="false">点赞 <b>732</b></button>
+            <button class="mini-btn fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="hot-card" data-cat="科技" data-text="智能终端 隐私权限 数据 更新 争议">
+          <div class="hot-top">
+            <span class="heat">热度 87</span><span class="cat">科技</span>
+          </div>
+          <h3>智能终端权限更新引发隐私边界讨论</h3>
+          <p>系统升级后部分权限默认策略调整，用户关注后台定位与剪贴板读取行为，技术博主与律师账号的解读内容形成二次传播峰值。</p>
+          <div class="meta-row">
+            <span class="src">信源：科技媒体 · 数码社区</span>
+            <button class="mini-btn like" type="button" aria-pressed="false">点赞 <b>658</b></button>
+            <button class="mini-btn fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="hot-card" data-cat="消费" data-text="社区团购 生鲜 品质 售后 退款">
+          <div class="hot-top">
+            <span class="heat">热度 84</span><span class="cat">消费</span>
+          </div>
+          <h3>社区团购生鲜品质争议集中在售后环节</h3>
+          <p>用户反馈集中在冷链保鲜与退款时效，团长角色成为舆论关注焦点，平台方的补偿方案发布后负面声量出现明显回落。</p>
+          <div class="meta-row">
+            <span class="src">信源：社群聊天 · 电商评价</span>
+            <button class="mini-btn like" type="button" aria-pressed="false">点赞 <b>521</b></button>
+            <button class="mini-btn fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="hot-card" data-cat="民生" data-text="供暖 温度 投诉 物业 冬季">
+          <div class="hot-top">
+            <span class="heat">热度 81</span><span class="cat">民生</span>
+          </div>
+          <h3>北方供暖初期温度达标率成为民生焦点</h3>
+          <p>居民在社交平台晒出室温记录，诉求集中于供热响应与物业沟通效率，主管部门的接诉即办反馈被持续转发跟进。</p>
+          <div class="meta-row">
+            <span class="src">信源：本地论坛 · 业主群</span>
+            <button class="mini-btn like" type="button" aria-pressed="false">点赞 <b>446</b></button>
+            <button class="mini-btn fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有找到匹配的热点线索，请尝试更换关键词或切换类别。</p>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="processTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Workflow</span>
+        <h2 id="processTitle">一条全网舆论热点实时监测的完整工作链路</h2>
+        <p>从信息采集到行动建议，监测系统把复杂的舆情研判拆解为可执行、可复用的四个环节，让团队在突发事件面前有章可循。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>采集与清洗</h3>
+          <p>按监测词库与主题策略持续采集公开信息，自动去重、剔除广告噪音，并对来源可信度进行分级标注。</p>
+        </article>
+        <article class="step">
+          <h3>聚类与热度计算</h3>
+          <p>将碎片化内容聚合为话题簇，结合互动量、扩散速度与信源权重输出热度分值，形成可视化的热点排行。</p>
+        </article>
+        <article class="step">
+          <h3>研判与预警</h3>
+          <p>依据阈值规则与人工复核结果触发分级预警，同步推送要点摘要、典型表述与传播走势，明确响应优先级。</p>
+        </article>
+        <article class="step">
+          <h3>回应与复盘</h3>
+          <p>跟踪回应发布后的情感与声量变化，验证处置效果，沉淀为案例库与词库资产，反哺下一轮监测策略。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" class="alt" aria-labelledby="caseTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Practice</span>
+        <h2 id="caseTitle">行业实践：不同场景下的舆情监测价值</h2>
+        <p>舆论热点实时监测的价值并不只体现在危机应对，更体现在日常经营中的风险前置识别与用户声音洞察。</p>
+      </div>
+      <div class="case-grid">
+        <article class="case">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1579532537598-459ecdaf39cc?auto=format&fit=crop&w=700&q=70" alt="品牌运营团队查看全网舆论热点实时监测数据看板" width="700" height="440" loading="lazy">
+          </figure>
+          <div class="body">
+            <h3>连锁零售：门店服务投诉前置识别</h3>
+            <p>通过门店、城市与店员关键词组合监测，提前捕捉服务态度类话题聚集，区域运营在负面声量成势前完成现场核查与整改。</p>
+            <div class="kpi"><span>预警提前 6 小时</span><span>投诉外溢下降 41%</span></div>
+          </div>
+        </article>
+        <article class="case">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=700&q=70" alt="政务工作人员分析民生舆论热点实时监测报告" width="700" height="440" loading="lazy">
+          </figure>
+          <div class="body">
+            <h3>城市服务：民生诉求热点归集</h3>
+            <p>将分散在留言板与本地论坛的诉求按主题归并，形成高发问题清单，使服务改进与统一回应口径更贴近真实民意。</p>
+            <div class="kpi"><span>诉求归类 12 类</span><span>响应周期缩短 2 天</span></div>
+          </div>
+        </article>
+        <article class="case">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=700&q=70" alt="科技企业团队围绕舆论热点实时监测时间线进行复盘" width="700" height="440" loading="lazy">
+          </figure>
+          <div class="body">
+            <h3>科技新品：发布期舆论节奏跟踪</h3>
+            <p>围绕新品功能、价格与交付周期建立专题监测，实时分辨真实反馈与营销噪音，为产品沟通与后续迭代提供依据。</p>
+            <div class="kpi"><span>专题覆盖 8 平台</span><span>关键议题识别率 93%</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="container grid-2">
+      <div>
+        <div class="section-head" style="margin-bottom:1rem">
+          <span class="tag">Insight</span>
+          <h2 id="insightTitle">舆论热点监测的关键指标怎么读</h2>
+        </div>
+        <p>热度、传播速度与情感倾向三者共同决定一条舆情线索的性质。热度衡量讨论规模，传播速度反映扩散是否失控，情感倾向则揭示公众的真实态度分布。当三者同时上行时，通常意味着话题已从局部讨论进入公共视野。</p>
+        <p>此外，信源结构同样值得关注。社交平台的短时爆发与主流媒体的跟进报道往往节奏不同，前者情绪浓度高、扩散快，后者更强调核实与责任追问。全网舆论热点实时监测系统通过区分信源层级与内容形态，帮助团队判断话题所处的阶段，避免用同一套口径应对不同舆论环境。</p>
+        <p>在实践层面，建议将监测指标与业务动作绑定：声量突增对应核实流程，情感转向对应回应窗口，热点回落对应复盘节点，让监测结果真正进入决策链路。</p>
+      </div>
+      <figure style="margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=70" alt="全网舆论热点实时监测系统展示热度指标与情感分布图表" width="900" height="600" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">关于全网舆论热点实时监测的常见问题</h2>
+        <p>以下是客户在评估与部署舆情监测能力时最常提出的问题，点击标题展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>全网舆论热点实时监测的数据多久更新一次？</summary>
+          <div class="faq-body">常规监测专题的数据刷新频率为分钟级，重点突发事件可提升至秒级抓取。预警推送在规则触发后第一时间发出，看板指标随采集结果同步更新，确保团队看到的是当前时段的舆论状态。</div>
+        </details>
+        <details class="faq">
+          <summary>监测范围是否覆盖短视频和评论区？</summary>
+          <div class="faq-body">覆盖。除了新闻站点与主流社交平台，系统同样采集短视频标题、话题标签与公开评论，并对评论区高频表达进行聚合，帮助识别容易被忽略的舆论苗头。</div>
+        </details>
+        <details class="faq">
+          <summary>如何避免预警过多造成的信息疲劳？</summary>
+          <div class="faq-body">预警支持按主题、信源、情感与热度阈值进行分级设置，重要事件走即时推送，一般性波动进入日报汇总。系统同时提供相似内容合并，减少重复提醒对值班人员的干扰。</div>
+        </details>
+        <details class="faq">
+          <summary>监测账号与关键词可以随时调整吗？</summary>
+          <div class="faq-body">可以。词库支持批量导入与实时生效，新增品牌、竞品、事件或地域关键词后可立即进入采集队列，历史数据同步纳入统计，便于开展同一话题的前后对比。</div>
+        </details>
+        <details class="faq">
+          <summary>能否按部门或项目分配查看权限？</summary>
+          <div class="faq-body">支持多账号与权限分级管理。可按专题、区域或业务线分配查看与导出权限，预警通知也可按值班表定向触达，便于总部与一线团队协同处置。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">现在开始，把舆论风险留在萌芽阶段</h2>
+          <p>留下您的监测需求，顾问将结合行业特征配置专题词库，并提供一次完整的全网舆论热点实时监测演示与研判报告样例。</p>
+        </div>
+        <div>
+          <div class="cta-actions">
+            <button class="btn btn-primary" type="button" data-toast="体验申请已提交，我们会尽快与您联系">申请监测体验</button>
+            <button class="btn btn-ghost" type="button" id="copyLinkBtn">复制本页链接</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>全网舆论热点实时监测</h4>
+        <p style="font-size:.9rem;color:#a9b8d1">舆观科技专注舆论热点实时监测与舆情分析服务，为品牌、政务与机构提供舆情预警、传播溯源与研判报告支持。</p>
+      </div>
+      <div>
+        <h4>产品能力</h4>
+        <ul>
+          <li><a href="#overview">实时监测能力</a></li>
+          <li><a href="#hotspots">热点榜单</a></li>
+          <li><a href="#process">监测流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>行业实践</h4>
+        <ul>
+          <li><a href="#cases">零售品牌监测</a></li>
+          <li><a href="#cases">城市民生诉求</a></li>
+          <li><a href="#insight">指标解读</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>服务热线：400-800-1930</li>
+          <li>工作时间：周一至周日 08:00-22:00</li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-note">
+      <span>© 2026 舆观科技 全网舆论热点实时监测</span>
+      <span>数据来源于公开信息，仅作舆情研判参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">申请全网舆论热点实时监测体验</h3>
+    <p>填写基本信息，顾问将为您配置专属监测专题并发送演示邀请。</p>
+    <label for="mName">联系人</label>
+    <input id="mName" type="text" placeholder="请输入您的姓名">
+    <label for="mOrg">机构或品牌名称</label>
+    <input id="mOrg" type="text" placeholder="请输入单位名称">
+    <label for="mKw">关注的关键词</label>
+    <input id="mKw" type="text" placeholder="例如：品牌名、产品名、所在城市">
+    <div class="row">
+      <button class="btn btn-ghost" type="button" id="modalCancel">稍后再说</button>
+      <button class="btn btn-primary" type="button" id="modalSubmit">提交申请</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var mainNav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncActive(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){ if(sec && sec.offsetTop <= pos) idx = i; });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', syncActive, {passive:true});
+  syncActive();
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 通用 Toast 按钮 */
+  document.querySelectorAll('[data-toast]').forEach(function(btn){
+    btn.addEventListener('click', function(){ showToast(btn.getAttribute('data-toast')); });
+  });
+
+  /* 体验弹窗 */
+  var mask = document.getElementById('modalMask');
+  var trialBtn = document.getElementById('trialBtn');
+  function openModal(){ mask.classList.add('show'); }
+  function closeModal(){ mask.classList.remove('show'); }
+  trialBtn.addEventListener('click', openModal);
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.getElementById('modalSubmit').addEventListener('click', function(){
+    closeModal();
+    showToast('申请已提交，监测顾问将尽快与您联系');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 热点筛选：搜索 + 类别 */
+  var hotCards = Array.prototype.slice.call(document.querySelectorAll('#hotList .hot-card'));
+  var searchInput = document.getElementById('hotSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var emptyNote = document.getElementById('emptyNote');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    hotCards.forEach(function(card){
+      var catOk = (currentCat === 'all') || (card.getAttribute('data-cat') === currentCat);
+      var text = (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var visible = catOk && qOk;
+      card.hidden = !visible;
+      if(visible) shown++;
+    });
+    emptyNote.hidden = shown !== 0;
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏状态切换 */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var numEl = btn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(on){ n -= 1; btn.setAttribute('aria-pressed','false'); btn.classList.remove('on'); }
+      else { n += 1; btn.setAttribute('aria-pressed','true'); btn.classList.add('on'); }
+      numEl.textContent = n;
+    });
+  });
+  document.querySelectorAll('.mini-btn.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.classList.toggle('on', !on);
+      btn.textContent = on ? '收藏' : '已收藏';
+    });
+  });
+
+  /* FAQ 手风琴：一次只展开一个 */
+  var faqs = Array.prototype.slice.call(document.querySelectorAll('details.faq'));
+  faqs.forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if(d.open){
+        faqs.forEach(function(other){ if(other !== d) other.open = false; });
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
